@@ -1,0 +1,19 @@
+text,label
+open youtube,open_youtube
+launch youtube,open_youtube
+go to youtube,open_youtube
+open calculator,open_calculator
+start calculator,open_calculator
+calculate something,open_calculator
+open camera,open_camera
+start camera,open_camera
+launch camera app,open_camera
+open chrome,open_chrome
+launch chrome,open_chrome
+open google,open_chrome
+open files,open_files
+show my files,open_files
+open file explorer,open_files
+shutdown computer,shutdown
+turn off computer,shutdown
+shutdown now,shutdown
